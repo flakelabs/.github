@@ -1,4 +1,7 @@
-<img src="https://raw.githubusercontent.com/flakelabs/.github/main/profile/cover.webp" width="100%" alt="Flake Labs">
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="https://raw.githubusercontent.com/flakelabs/.github/main/profile/drift.webp">
+  <img src="https://raw.githubusercontent.com/flakelabs/.github/main/profile/drift.png" width="100%" alt="Flake Labs">
+</picture>
 
 We build tools for designers, experiment with light and motion, and make games for the browser.
 
