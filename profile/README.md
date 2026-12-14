@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="https://raw.githubusercontent.com/flakelabs/.github/main/profile/drift.webp">
+  <source media="(prefers-reduced-motion: no-preference)" type="image/webp" srcset="https://raw.githubusercontent.com/flakelabs/.github/main/profile/drift-v2.webp">
   <img src="https://raw.githubusercontent.com/flakelabs/.github/main/profile/drift.png" width="100%" alt="Flake Labs">
 </picture>
 
